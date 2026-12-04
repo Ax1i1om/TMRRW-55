@@ -1003,7 +1003,7 @@ footer {{
     <div class="hero-meta">
       <span>PROJECT: <b>TMRRW 55</b> (AXIIIOM DOT ITERATION III)</span>
       <span>GRID: <b>5×5 ANISOTROPIC MATRIX</b></span>
-      <span class="tag-red">AUDITED · 103 GLYPHS · 0 COLLISIONS</span>
+      <span class="tag-red">AUDITED · 197 GLYPHS · 0 COLLISIONS</span>
     </div>
 
     <div class="hero-stage show-datum" id="hero-stage">
@@ -1013,7 +1013,7 @@ footer {{
 
     <div class="hero-bottom">
       <p class="hero-lead">
-        以 <strong>Nothing Ndot-55</strong> 的 5 行极简大点阵与“横紧纵疏”非等距硬件节拍为骨，融合 <strong>Abster / Azonix / Anurati / Blanka</strong> 的建筑级断笔语言。全字库 103 个字符 100% 锁死于同一正交矩阵，以 <strong>Row-3 建筑水平光缝</strong> 取代原草稿的离散坏点，提供 <strong>Rift（平衡旗舰）</strong>、<strong>Phantom（先锋极简）</strong> 与 <strong>Core（无断笔基准）</strong> 三重真 TrueType 字库。
+        以 <strong>Nothing Ndot-55</strong> 的 5 行极简大点阵与“横紧纵疏”非等距硬件节拍为骨，融合 <strong>Abster / Azonix / Anurati / Blanka</strong> 的建筑级断笔语言。全字库 <strong>197 个字符</strong>（含完整西欧 Latin-1 变音字母、连字、货币、数学与 UI 箭头）100% 锁死于同一正交矩阵，以 <strong>Row-3 建筑水平光缝</strong> 统领断笔，提供 <strong>Rift（平衡旗舰）</strong>、<strong>Phantom（先锋极简）</strong> 与 <strong>Core（无断笔基准）</strong> 三重真 TrueType 字库。
       </p>
       <div class="hero-downloads">
         <a class="btn btn-red" download="TMRRW55-Rift.ttf" href="data:font/ttf;base64,{rift_b64}">↓ Rift.ttf (旗舰)</a>
@@ -1071,6 +1071,8 @@ footer {{
       <button type="button" class="btn" data-val="ANURATI BLANKA">ANURATI BLANKA</button>
       <button type="button" class="btn" data-val="NOTHING LONDON">NOTHING LONDON</button>
       <button type="button" class="btn" data-val="APEX AXIIIOM">APEX AXIIIOM</button>
+      <button type="button" class="btn" data-val="café naïve ü ß ← →">扩展欧文 · café naïve ü ß ← →</button>
+      <button type="button" class="btn" data-val="€24°C ± 98% © 2026 ↗">货币/温度/箭头</button>
       <button type="button" class="btn" data-val="Aa Bb Ee Ff Hh Kk">大小写与 H/a</button>
       <button type="button" class="btn" data-val="() <> [] $%&@?~">全符号严审</button>
       <button type="button" class="btn" data-val="Il1 O0 B3 D) 2026">防混淆严审</button>
@@ -1132,7 +1134,9 @@ footer {{
             <button type="button" class="btn active" data-grp="upper">大写 A–Z</button>
             <button type="button" class="btn" data-grp="lower">小写 a–z</button>
             <button type="button" class="btn" data-grp="digits">数字 0–9</button>
-            <button type="button" class="btn" data-grp="punct">标点符号</button>
+            <button type="button" class="btn" data-grp="punct">基础标点</button>
+            <button type="button" class="btn" data-grp="latin_ext">扩展拉丁 À–ÿ</button>
+            <button type="button" class="btn" data-grp="ext">欧文/货币/箭头</button>
           </div>
           <div class="btn-group" id="mech-filter">
             <button type="button" class="btn active" data-mech="all">全部</button>
@@ -1306,17 +1310,19 @@ footer {{
     <div class="sec-head">
       <div>
         <div class="sec-num">05 / FULL GLYPH AUDIT LEDGER</div>
-        <h2 class="sec-title">103 字符逐字审计总账</h2>
+        <h2 class="sec-title">197 字符逐字审计总账</h2>
       </div>
       <p class="sec-sub">点击任意一行将自动跳转并在上方「单字点阵显微解剖台」中打开该字符的蓝图坐标。</p>
     </div>
 
     <div class="audit-tools">
       <div class="btn-group" id="ledger-filter">
-        <button type="button" class="btn active" data-lf="all">全部 (103)</button>
+        <button type="button" class="btn active" data-lf="all">全部 (197)</button>
         <button type="button" class="btn" data-lf="upper">大写 A–Z</button>
         <button type="button" class="btn" data-lf="lower">小写 a–z</button>
         <button type="button" class="btn" data-lf="digits">数字 0–9</button>
+        <button type="button" class="btn" data-lf="latin_ext">扩展拉丁</button>
+        <button type="button" class="btn" data-lf="ext">欧文/符号/箭头</button>
         <button type="button" class="btn" data-lf="broken">全部断笔字</button>
       </div>
       <input class="audit-search" id="ledger-search" type="search" placeholder="搜索字符或审计关键词…">
@@ -1353,19 +1359,23 @@ const GLYPHS = {glyph_db_json};
 const BY_CHAR = Object.fromEntries(GLYPHS.map(g => [g.char, g]));
 
 const MECH_META = {{
-  horizon:  {{ label: "ROW-3 HORIZON · 建筑光缝", broken: true }},
-  crossbar: {{ label: "CROSSBAR OMISSION · 横梁省笔", broken: true }},
-  aperture: {{ label: "JOINT APERTURE · 开放气口", broken: true }},
-  detach:   {{ label: "COLUMN DETACH · 构件分离", broken: true }},
-  anchor:   {{ label: "SOLID ANCHOR · 结构实锚", broken: false }},
-  punct:    {{ label: "PUNCTUATION · 网格标点", broken: false }},
+  horizon:   {{ label: "ROW-3 HORIZON · 建筑光缝", broken: true }},
+  crossbar:  {{ label: "CROSSBAR OMISSION · 横梁省笔", broken: true }},
+  aperture:  {{ label: "JOINT APERTURE · 开放气口", broken: true }},
+  detach:    {{ label: "COLUMN DETACH · 构件分离", broken: true }},
+  anchor:    {{ label: "SOLID ANCHOR · 结构实锚", broken: false }},
+  punct:     {{ label: "PUNCTUATION · 基础标点", broken: false }},
+  latin_ext: {{ label: "LATIN-1 EXT · 扩展变音拉丁", broken: false }},
+  ext:       {{ label: "EXTENDED · 欧文/货币/箭头", broken: false }},
 }};
 
 const GROUPS = {{
-  upper:  g => /^[A-Z]$/.test(g.char),
-  lower:  g => /^[a-z]$/.test(g.char),
-  digits: g => /^[0-9]$/.test(g.char),
-  punct:  g => !/^[A-Za-z0-9]$/.test(g.char),
+  upper:     g => /^[A-Z]$/.test(g.char),
+  lower:     g => /^[a-z]$/.test(g.char),
+  digits:    g => /^[0-9]$/.test(g.char),
+  punct:     g => g.mechanism === "punct",
+  latin_ext: g => g.mechanism === "latin_ext",
+  ext:       g => g.mechanism === "ext",
 }};
 
 // Theme & Hero Datum toggles
@@ -1488,8 +1498,11 @@ function renderMicroscope() {{
   const cols = Math.max(5, cut.cols, core.cols);
   const DX = 52, DY = 67.24, R = 22.4; // exact scaled 116:150:50 ratio!
   const padL = 96, padR = 26, padT = 34, padB = 34;
-  const hasRow5 = cut.grid.some(([c, r]) => r === 5) || core.grid.some(([c, r]) => r === 5);
-  const rows = hasRow5 ? [5, 4, 3, 2, 1, 0, -1] : [4, 3, 2, 1, 0, -1];
+  let maxRow = 4;
+  for (const [, r] of cut.grid) if (r > maxRow) maxRow = r;
+  for (const [, r] of core.grid) if (r > maxRow) maxRow = r;
+  const rows = [];
+  for (let r = maxRow; r >= -1; r--) rows.push(r);
   const topRow = rows[0];
   const w = padL + (cols - 1) * DX + padR + R * 2;
   const h = padT + (rows.length - 1) * DY + padB + R * 2;
@@ -1579,6 +1592,8 @@ function renderLedger() {{
     if (ledgerFilter === "upper" && !GROUPS.upper(g)) return false;
     if (ledgerFilter === "lower" && !GROUPS.lower(g)) return false;
     if (ledgerFilter === "digits" && !GROUPS.digits(g)) return false;
+    if (ledgerFilter === "latin_ext" && !GROUPS.latin_ext(g)) return false;
+    if (ledgerFilter === "ext" && !GROUPS.ext(g)) return false;
     if (ledgerFilter === "broken" && !MECH_META[g.mechanism]?.broken) return false;
     if (q) {{
       const hay = `${{g.char}} ${{g.code}} ${{g.note}} ${{g.mechanism}}`.toLowerCase();

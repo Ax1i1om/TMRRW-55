@@ -15,7 +15,7 @@
 
 ---
 
-## Visual Specimen / 视觉全表（103 Glyphs Audited）
+## Visual Specimen / 视觉全表（197 Glyphs Audited）
 
 ### Uppercase — Rift (`A–Z`)
 ![TMRRW 55 Rift Uppercase](assets/rift_upper.png)
@@ -31,6 +31,12 @@
 
 ### Symbols & Punctuation (`40 Glyphs`)
 ![TMRRW 55 Symbols](assets/rift_symbols.png)
+
+### Extended Latin-1 Supplement (`54 Accented Glyphs: À–ÿ`)
+![TMRRW 55 Extended Latin](assets/ext_latin.png)
+
+### European Specials, Currencies, Math & UI Arrows (`40 Glyphs: ß Æ Œ Ø € £ ¥ ° ± × ÷ © ® ™ ← → ↑ ↓ ↗ ✓`)
+![TMRRW 55 Extended Symbols and Arrows](assets/ext_symbols.png)
 
 ---
 

@@ -22,7 +22,7 @@ RADIUS = 50
 DIAM = 100
 DX = 116
 DY = 150
-ASCENT = 850
+ASCENT = 1180
 DESCENT = -200
 CAP_HEIGHT = 700
 X_HEIGHT = 550
@@ -746,6 +746,293 @@ CORE_SHAPES = {
         '.',
         '.',
     ])),
+
+    # --- EXTENDED EUROPEAN SPECIALS & LIGATURES ---
+    'ß': (4, parse_art([
+        '.##.',
+        '#..#',
+        '#.#.',
+        '#..#',
+        '#.#.',
+    ])),
+    'Æ': (7, parse_art([
+        '..#####',
+        '.#.#...',
+        '#..###.',
+        '####...',
+        '#..####',
+    ])),
+    'æ': (6, parse_art([
+        '.##.##',
+        '..####',
+        '#.#...',
+        '.#####',
+    ])),
+    'Œ': (7, parse_art([
+        '.######',
+        '#..#...',
+        '#..###.',
+        '#..#...',
+        '.######',
+    ])),
+    'œ': (6, parse_art([
+        '.#.##.',
+        '#.#.##',
+        '#.#...',
+        '.#.###',
+    ])),
+    'Ø': (5, parse_art([
+        '.####',
+        '#..##',
+        '#.#.#',
+        '##..#',
+        '####.',
+    ])),
+    'ø': (4, parse_art([
+        '.###',
+        '#.##',
+        '##.#',
+        '###.',
+    ])),
+    'Ð': (5, parse_art([
+        '.###.',
+        '.#..#',
+        '###.#',
+        '.#..#',
+        '.###.',
+    ])),
+    'ð': (4, parse_art([
+        '#.#.',
+        '.###',
+        '#..#',
+        '#..#',
+        '.##.',
+    ])),
+    'Þ': (5, parse_art([
+        '#....',
+        '####.',
+        '#...#',
+        '####.',
+        '#....',
+    ])),
+    'þ': (4, parse_art([
+        '#...',
+        '###.',
+        '#..#',
+        '#..#',
+        '###.',
+        '#...',
+    ], bottom_row=-1)),
+    '¡': (1, parse_art([
+        '#',
+        '.',
+        '#',
+        '#',
+        '#',
+    ], bottom_row=-1)),
+    '¿': (5, parse_art([
+        '..#..',
+        '.....',
+        '.##..',
+        '#...#',
+        '.###.',
+    ], bottom_row=-1)),
+    '«': (6, parse_art([
+        '......',
+        '.#..#.',
+        '#..#..',
+        '.#..#.',
+        '......',
+    ])),
+    '»': (6, parse_art([
+        '......',
+        '.#..#.',
+        '..#..#',
+        '.#..#.',
+        '......',
+    ])),
+
+    # --- CURRENCIES, MATH & HARDWARE TECHNICAL SYMBOLS ---
+    '€': (6, parse_art([
+        '..####',
+        '####..',
+        '.#....',
+        '####..',
+        '..####',
+    ])),
+    '£': (5, parse_art([
+        '..##.',
+        '.#..#',
+        '####.',
+        '.#...',
+        '#####',
+    ])),
+    '¥': (5, parse_art([
+        '#...#',
+        '.#.#.',
+        '#####',
+        '..#..',
+        '..#..',
+    ])),
+    '¢': (4, parse_art([
+        '..#.',
+        '.###',
+        '#...',
+        '#...',
+        '.###',
+        '..#.',
+    ], bottom_row=-1)),
+    '°': (3, parse_art([
+        '.#.',
+        '#.#',
+        '.#.',
+        '...',
+        '...',
+    ])),
+    '±': (3, parse_art([
+        '.#.',
+        '###',
+        '.#.',
+        '...',
+        '###',
+    ])),
+    '×': (3, parse_art([
+        '...',
+        '#.#',
+        '.#.',
+        '#.#',
+        '...',
+    ])),
+    '÷': (3, parse_art([
+        '.#.',
+        '...',
+        '###',
+        '...',
+        '.#.',
+    ])),
+    '≠': (4, parse_art([
+        '..#.',
+        '####',
+        '.#..',
+        '####',
+        '#...',
+    ])),
+    '≈': (6, parse_art([
+        '.##..#',
+        '#..##.',
+        '......',
+        '.##..#',
+        '#..##.',
+    ])),
+    '©': (7, parse_art([
+        '.#####.',
+        '#..##.#',
+        '#.#...#',
+        '#..##.#',
+        '.#####.',
+    ])),
+    '®': (7, parse_art([
+        '.#####.',
+        '#.##..#',
+        '#.#.#.#',
+        '#.#..##',
+        '.#####.',
+    ])),
+    '™': (7, parse_art([
+        '###.#.#',
+        '.#..###',
+        '.#..#.#',
+        '.......',
+        '.......',
+    ])),
+    '§': (4, parse_art([
+        '.###',
+        '#...',
+        '.##.',
+        '#..#',
+        '.##.',
+        '...#',
+        '###.',
+    ], bottom_row=-1)),
+    '•': (2, parse_art([
+        '....',
+        '....',
+        '##',
+        '##',
+        '....',
+    ])),
+    '✓': (5, parse_art([
+        '....#',
+        '...#.',
+        '#.#..',
+        '.#...',
+        '.....',
+    ])),
+
+    # --- DIRECTIONAL UI ARROWS ---
+    '←': (5, parse_art([
+        '.....',
+        '.#...',
+        '#####',
+        '.#...',
+        '.....',
+    ])),
+    '→': (5, parse_art([
+        '.....',
+        '...#.',
+        '#####',
+        '...#.',
+        '.....',
+    ])),
+    '↑': (5, parse_art([
+        '..#..',
+        '.###.',
+        '..#..',
+        '..#..',
+        '..#..',
+    ])),
+    '↓': (5, parse_art([
+        '..#..',
+        '..#..',
+        '..#..',
+        '.###.',
+        '..#..',
+    ])),
+    '↔': (5, parse_art([
+        '.....',
+        '.#.#.',
+        '#####',
+        '.#.#.',
+        '.....',
+    ])),
+    '↖': (5, parse_art([
+        '###..',
+        '##...',
+        '#.#..',
+        '...#.',
+        '....#',
+    ])),
+    '↗': (5, parse_art([
+        '..###',
+        '...##',
+        '..#.#',
+        '.#...',
+        '#....',
+    ])),
+    '↘': (5, parse_art([
+        '#....',
+        '.#...',
+        '..#.#',
+        '...##',
+        '..###',
+    ])),
+    '↙': (5, parse_art([
+        '....#',
+        '...#.',
+        '#.#..',
+        '##...',
+        '###..',
+    ])),
 }
 
 # ==============================================================================
@@ -868,6 +1155,28 @@ RIFT_OVERRIDES = {
         '#..',
         '#..',
         '#..',
+    ])),
+    # Extended ligatures also harmonize with Rift broken strokes
+    'Æ': (7, parse_art([
+        '..#####',
+        '.#.....',
+        '#..###.',
+        '#......',
+        '#..####',
+    ])),
+    'Œ': (7, parse_art([
+        '.######',
+        '#......',
+        '#..###.',
+        '#......',
+        '.######',
+    ])),
+    'Þ': (5, parse_art([
+        '#....',
+        '####.',
+        '....#',
+        '####.',
+        '#....',
     ])),
 }
 
@@ -1067,7 +1376,156 @@ RIFT_AUDIT_NOTES = {
     '”': ('punct', '5 列双闭弯引号，与双开引号严格镜像且双笔分离清晰。'),
     '…': ('punct', '5 列三点等距省略号，点间留出 132 u 充沛节奏。'),
     '·': ('punct', '1 列中圆点，精准居中于 Row 2（y=350）。'),
+    # Extended European, Currencies, Math & UI Arrows
+    'ß': ('ext', '4 列德语 ß（Eszett），保留左竖与圆顶双弧、下端开放收口，与大写 B 彻底区分。'),
+    'Æ': ('ext', '7 列连字 Æ，Rift 版继承 A 无横杠与 E 悬浮横梁建筑语言。'),
+    'æ': ('ext', '6 列小写连字 æ，共享中竖紧凑融合。'),
+    'Œ': ('ext', '7 列连字 Œ，Rift 版融合 O 圆弧与 E 悬浮三横。'),
+    'œ': ('ext', '6 列小写连字 œ，与 æ 保持同等节拍。'),
+    'Ø': ('ext', '5×5 斜切北欧 Ø，完整 45° 斜线贯穿削角圆环。'),
+    'ø': ('ext', '4×4 小写斜切 ø，比例与 o 同源。'),
+    'Ð': ('ext', '5×5 冰岛语 Ð，Rift 版呼应开放左脊 D 并保留中横标志。'),
+    'ð': ('ext', '4 列小写 ð，顶部保留标志性斜交横撇。'),
+    'Þ': ('ext', '5×5 冰岛语 Þ，Rift 版开放中碗左上气口。'),
+    'þ': ('ext', '4 列小写 þ，兼具完整升部与降部。'),
+    '¡': ('ext', '西班牙语倒感叹号，对齐降部 Row -1。'),
+    '¿': ('ext', '5 列西班牙语倒问号，对称对应 ?。'),
+    '«': ('ext', '5 列双左书名引号（法/欧式 Guillemet）。'),
+    '»': ('ext', '5 列双右书名引号，与 « 严格镜像。'),
+    '€': ('ext', '5×5 欧元符号，平切圆弧配双横杠。'),
+    '£': ('ext', '5×5 英镑符号，顶部圆钩、中腰横杠与满宽底座。'),
+    '¥': ('ext', '5×5 日元/人民币符号，对称 V 顶配清晰单横杠避免堆墨。'),
+    '¢': ('ext', '4 列美分符号，上下纵标伸出于 C 弧之外保持内腔通透。'),
+    '°': ('ext', '3 列上标角度/温度符号（如 24°C），空心菱环清晰利落。'),
+    '±': ('ext', '3 列正负号，上十字下横杠垂直居中。'),
+    '×': ('ext', '3 列数学乘号，居中于数学中轴 Row 2，与小写 x 区分。'),
+    '÷': ('ext', '3 列数学除号，中横与上下圆点保持整行独立气隙。'),
+    '≠': ('ext', '4 列不等号，斜线精准贯穿等号双横。'),
+    '≈': ('ext', '6 列约等号，双层 180° 对称正弦波。'),
+    '©': ('ext', '7 列版权符号，外环与内 C 保留整列净空通道。'),
+    '®': ('ext', '7 列注册商标符号，外环与内 R 分层清晰不糊点。'),
+    '™': ('ext', '7 列上标商标符号 TM，紧凑居于 Row 4–2。'),
+    '§': ('ext', '4 列章节符号，双 S 交错居中并适度上下舒展。'),
+    '•': ('ext', '2×2 实心项目圆点，视觉权重明确重于单点中圆点 ·。'),
+    '✓': ('ext', '5 列确认勾选符号，45° 利落折角。'),
+    '←': ('ext', '5 列左向 UI 箭头，居中于数学轴 Row 2，与 Ndot-55 风格同源。'),
+    '→': ('ext', '5 列右向 UI 箭头，与 ← 严格镜像。'),
+    '↑': ('ext', '5 列上向 UI 箭头，顶部 3 点锐利箭头。'),
+    '↓': ('ext', '5 列下向 UI 箭头，与 ↑ 严格镜像。'),
+    '↔': ('ext', '5 列双向水平箭头，对称锐利。'),
+    '↖': ('ext', '5×5 左上 45° 对角 UI 箭头。'),
+    '↗': ('ext', '5×5 右上 45° 外链/跳转 UI 箭头。'),
+    '↘': ('ext', '5×5 右下 45° 对角 UI 箭头。'),
+    '↙': ('ext', '5×5 左下 45° 对角 UI 箭头。'),
 }
+
+# ==============================================================================
+# LATIN-1 SUPPLEMENT & DIACRITIC COMPOSER (Inherits Core / Rift / Phantom cuts!)
+# ==============================================================================
+ACCENT_SPEC = [
+    # (composed_char, base_char, accent_type, zh_label)
+    ('À', 'A', 'grave', '大写 A 加抑音符'), ('Á', 'A', 'acute', '大写 A 加锐音符'),
+    ('Â', 'A', 'circ',  '大写 A 加扬抑符'), ('Ã', 'A', 'tilde', '大写 A 加波浪符'),
+    ('Ä', 'A', 'uml',   '大写 A 加分音符'), ('Å', 'A', 'ring',  '大写 A 加圆环符'),
+    ('Ç', 'C', 'ced',   '大写 C 加软音符'),
+    ('È', 'E', 'grave', '大写 E 加抑音符'), ('É', 'E', 'acute', '大写 E 加锐音符'),
+    ('Ê', 'E', 'circ',  '大写 E 加扬抑符'), ('Ë', 'E', 'uml',   '大写 E 加分音符'),
+    ('Ì', 'I', 'grave', '大写 I 加抑音符'), ('Í', 'I', 'acute', '大写 I 加锐音符'),
+    ('Î', 'I', 'circ',  '大写 I 加扬抑符'), ('Ï', 'I', 'uml',   '大写 I 加分音符'),
+    ('Ñ', 'N', 'tilde', '大写 N 加波浪符'),
+    ('Ò', 'O', 'grave', '大写 O 加抑音符'), ('Ó', 'O', 'acute', '大写 O 加锐音符'),
+    ('Ô', 'O', 'circ',  '大写 O 加扬抑符'), ('Õ', 'O', 'tilde', '大写 O 加波浪符'),
+    ('Ö', 'O', 'uml',   '大写 O 加分音符'),
+    ('Ù', 'U', 'grave', '大写 U 加抑音符'), ('Ú', 'U', 'acute', '大写 U 加锐音符'),
+    ('Û', 'U', 'circ',  '大写 U 加扬抑符'), ('Ü', 'U', 'uml',   '大写 U 加分音符'),
+    ('Ý', 'Y', 'acute', '大写 Y 加锐音符'), ('Ÿ', 'Y', 'uml',   '大写 Y 加分音符'),
+    # Lowercase
+    ('à', 'a', 'grave', '小写 a 加抑音符'), ('á', 'a', 'acute', '小写 a 加锐音符'),
+    ('â', 'a', 'circ',  '小写 a 加扬抑符'), ('ã', 'a', 'tilde', '小写 a 加波浪符'),
+    ('ä', 'a', 'uml',   '小写 a 加分音符'), ('å', 'a', 'ring',  '小写 a 加圆环符'),
+    ('ç', 'c', 'ced',   '小写 c 加软音符'),
+    ('è', 'e', 'grave', '小写 e 加抑音符'), ('é', 'e', 'acute', '小写 e 加锐音符'),
+    ('ê', 'e', 'circ',  '小写 e 加扬抑符'), ('ë', 'e', 'uml',   '小写 e 加分音符'),
+    ('ì', 'i', 'grave', '小写 i 去点加抑音符'), ('í', 'i', 'acute', '小写 i 去点加锐音符'),
+    ('î', 'i', 'circ',  '小写 i 去点加扬抑符'), ('ï', 'i', 'uml',   '小写 i 去点加分音符'),
+    ('ñ', 'n', 'tilde', '小写 n 加波浪符'),
+    ('ò', 'o', 'grave', '小写 o 加抑音符'), ('ó', 'o', 'acute', '小写 o 加锐音符'),
+    ('ô', 'o', 'circ',  '小写 o 加扬抑符'), ('õ', 'o', 'tilde', '小写 o 加波浪符'),
+    ('ö', 'o', 'uml',   '小写 o 加分音符'),
+    ('ù', 'u', 'grave', '小写 u 加抑音符'), ('ú', 'u', 'acute', '小写 u 加锐音符'),
+    ('û', 'u', 'circ',  '小写 u 加扬抑符'), ('ü', 'u', 'uml',   '小写 u 加分音符'),
+    ('ý', 'y', 'acute', '小写 y 加锐音符'), ('ÿ', 'y', 'uml',   '小写 y 加分音符'),
+]
+
+def compose_extended(base_shapes):
+    out = dict(base_shapes)
+    for ch, base, acc, label in ACCENT_SPEC:
+        b_cols, b_pts = out[base]
+        pts = list(b_pts)
+        cols = b_cols
+        is_upper = base.isupper()
+
+        # Center narrow I / i onto 3 columns so diacritics never overhang
+        if base == 'I':
+            cols = 3
+            pts = [(1, r) for _, r in b_pts]
+        elif base == 'i':
+            cols = 3
+            # Dotless i stem (r2, r1, r0)
+            pts = [(1, r) for _, r in b_pts if r <= 2]
+
+        # Horizontal anchor column
+        cx = 1 if base == 'a' else (cols - 1) // 2
+        if base in ('a',):
+            # Center accents over the 4-col bowl of lowercase 'a' (cols 0..3)
+            cx = 1
+
+        # Vertical base row for diacritic
+        if acc == 'ced':
+            # Cedilla sits cleanly on descender row -1 centered under C / c
+            c_ced = 2
+            pts.extend([(c_ced, -1), (c_ced - 1, -1)])
+        else:
+            if base == 'i':
+                r_low = 4
+                r_uml = 4
+            elif is_upper:
+                # Uppercase base ends at Row 4 -> Row 5 completely open air (200u), accents on Row 6..7!
+                r_low = 6
+                r_uml = 6
+            else:
+                # Lowercase base ends at Row 3 -> Row 4 completely open air (200u), accents on Row 5..6!
+                r_low = 5
+                r_uml = 5
+
+            if acc == 'uml':
+                if cols >= 5 and base != 'a':
+                    pts.extend([(1, r_uml), (3, r_uml)])
+                elif cols == 3:
+                    pts.extend([(0, r_uml), (2, r_uml)])
+                else:
+                    pts.extend([(0, r_uml), (3, r_uml)])
+            elif acc == 'acute':
+                c0 = max(0, min(cols - 2, cx))
+                pts.extend([(c0, r_low), (c0 + 1, r_low + 1)])
+            elif acc == 'grave':
+                c0 = max(0, min(cols - 2, cx))
+                pts.extend([(c0 + 1, r_low), (c0, r_low + 1)])
+            elif acc == 'circ':
+                c_mid = 2 if (cols >= 5 and base != 'a') else (1 if cols <= 4 else 1)
+                pts.extend([(c_mid - 1, r_low), (c_mid, r_low + 1), (c_mid + 1, r_low)])
+            elif acc == 'tilde':
+                if cols >= 5 and base != 'a':
+                    pts.extend([(1, r_low), (2, r_low + 1), (3, r_low), (4, r_low + 1)])
+                else:
+                    pts.extend([(0, r_low), (1, r_low + 1), (2, r_low), (3, r_low + 1)])
+            elif acc == 'ring':
+                c_mid = 2
+                pts.append((c_mid, r_uml))
+
+        out[ch] = (cols, sorted(set(pts)))
+        RIFT_AUDIT_NOTES.setdefault(ch, ('latin_ext', f'{label}；完整继承基字 {base} 的断笔/晶格结构，附加符严格锁死于高位点阵。'))
+    return out
 
 # ==============================================================================
 # KERNING PAIRS (Font Units, applied cleanly in `kern` table)
@@ -1368,7 +1826,7 @@ def compile_ttf(family_name, subfamily_name, ps_name, description, shapes):
         50, 300,       # strikeout
         0,             # sFamilyClass
         b'\x02\x0b\x05\x03\x02\x02\x02\x02\x02\x04',  # panose
-        1, 0, 0, 0,    # unicode ranges (Basic Latin)
+        0x80000003, 0x00000062, 0, 0,  # unicode ranges (Basic Latin, Latin-1, Punctuation, Currency, Arrows, Math)
         b'TMRW',       # achVendID
         0x0040,        # fsSelection (REGULAR)
         min(cps), max(cps),
@@ -1522,11 +1980,13 @@ def main():
     out_dir = os.path.join(base_dir, 'fonts')
     os.makedirs(out_dir, exist_ok=True)
 
-    core_shapes = dict(CORE_SHAPES)
+    core_shapes = compose_extended(dict(CORE_SHAPES))
     rift_shapes = dict(CORE_SHAPES)
     rift_shapes.update(RIFT_OVERRIDES)
+    rift_shapes = compose_extended(rift_shapes)
     phantom_shapes = dict(CORE_SHAPES)
     phantom_shapes.update(PHANTOM_OVERRIDES)
+    phantom_shapes = compose_extended(phantom_shapes)
 
     fonts_spec = [
         ('rift', 'TMRRW 55 Rift', 'Regular', 'TMRRW55-Rift',
