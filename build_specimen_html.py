@@ -112,7 +112,7 @@ HTML = f"""<!doctype html>
   --f-legacy: "Legacy-Eclipse", sans-serif;
   --test-size: 68px;
   --test-track: 2px;
-  --test-lh: 1.15;
+  --test-lh: 1.35;
 }}
 
 :root[data-theme="light"] {{
@@ -1058,8 +1058,8 @@ footer {{
         <input id="sl-track" type="range" min="-4" max="24" value="2">
       </div>
       <div class="field">
-        <label for="sl-lh">行高 <output id="out-lh">1.15</output></label>
-        <input id="sl-lh" type="range" min="0.90" max="1.60" step="0.05" value="1.15">
+        <label for="sl-lh">行高 <output id="out-lh">1.35</output></label>
+        <input id="sl-lh" type="range" min="1.05" max="1.80" step="0.05" value="1.35">
       </div>
       <button type="button" class="btn" id="toggle-guides" aria-pressed="true">标尺线</button>
     </div>

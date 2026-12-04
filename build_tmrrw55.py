@@ -22,7 +22,7 @@ RADIUS = 50
 DIAM = 100
 DX = 116
 DY = 150
-ASCENT = 1180
+ASCENT = 1050
 DESCENT = -200
 CAP_HEIGHT = 700
 X_HEIGHT = 550
@@ -1672,8 +1672,8 @@ def compose_extended(base_shapes):
                 r_low = 4
                 r_uml = 4
             elif is_upper:
-                # Uppercase base ends at Row 4 -> Row 5 completely open air (200u), accents on Row 6..7!
-                r_low = 6
+                # Uppercase base ends at Row 4 (700) -> accents sit at Row 5..6 (750..1000, strictly within 1.00 em!)
+                r_low = 5
                 r_uml = 6
             else:
                 # Lowercase base ends at Row 3 -> Row 4 completely open air (200u), accents on Row 5..6!
