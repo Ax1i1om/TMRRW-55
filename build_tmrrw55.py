@@ -1033,6 +1033,150 @@ CORE_SHAPES = {
         '##...',
         '###..',
     ])),
+
+    # --- NDOT-55 FULL PARITY: SPACES, LATIN EXT-A, SPACING/COMBINING DIACRITICS & QUOTES ---
+    '\u00a0': (0, []),  # NO-BREAK SPACE
+    '\u00ad': (0, []),  # SOFT HYPHEN
+    'ı': (1, parse_art([
+        '#',
+        '#',
+        '#',
+    ])),
+    'Ł': (5, parse_art([
+        '.#...',
+        '.##..',
+        '.#...',
+        '##...',
+        '.####',
+    ])),
+    'ł': (3, parse_art([
+        '.#.',
+        '.##',
+        '.#.',
+        '##.',
+        '.##',
+    ])),
+    '¨': (3, parse_art([
+        '#.#',
+        '...',
+        '...',
+        '...',
+        '...',
+    ])),
+    '´': (2, parse_art([
+        '.#',
+        '#.',
+        '..',
+        '..',
+        '..',
+    ])),
+    '¸': (2, parse_art([
+        '.#',
+        '##',
+    ], bottom_row=-1)),
+    'ˆ': (3, parse_art([
+        '.#.',
+        '#.#',
+        '...',
+        '...',
+        '...',
+    ])),
+    'ˇ': (3, parse_art([
+        '#.#',
+        '.#.',
+        '...',
+        '...',
+        '...',
+    ])),
+    '˘': (4, parse_art([
+        '#..#',
+        '.##.',
+        '....',
+        '....',
+        '....',
+    ])),
+    '˙': (1, parse_art([
+        '#',
+        '.',
+        '.',
+        '.',
+        '.',
+    ])),
+    '˚': (3, parse_art([
+        '.#.',
+        '#.#',
+        '.#.',
+        '...',
+        '...',
+    ])),
+    '˛': (2, parse_art([
+        '#.',
+        '.#',
+    ], bottom_row=-1)),
+    '˜': (4, parse_art([
+        '.#.#',
+        '#.#.',
+        '....',
+        '....',
+        '....',
+    ])),
+    '˝': (5, parse_art([
+        '.#..#',
+        '#..#.',
+        '.....',
+        '.....',
+        '.....',
+    ])),
+    # Zero-width Combining Diacritical Marks (U+0300..U+0328)
+    '\u0300': (2, parse_art(['#.', '.#'], bottom_row=5)),          # COMBINING GRAVE
+    '\u0301': (2, parse_art(['.#', '#.'], bottom_row=5)),          # COMBINING ACUTE
+    '\u0302': (3, parse_art(['.#.', '#.#'], bottom_row=5)),        # COMBINING CIRCUMFLEX
+    '\u0303': (4, parse_art(['.#.#', '#.#.'], bottom_row=5)),      # COMBINING TILDE
+    '\u0306': (4, parse_art(['#..#', '.##.'], bottom_row=5)),      # COMBINING BREVE
+    '\u0307': (1, parse_art(['#'], bottom_row=5)),                 # COMBINING DOT ABOVE
+    '\u0308': (3, parse_art(['#.#'], bottom_row=5)),               # COMBINING DIAERESIS
+    '\u030a': (1, parse_art(['#'], bottom_row=5)),                 # COMBINING RING ABOVE
+    '\u030b': (5, parse_art(['.#..#', '#..#.'], bottom_row=5)),    # COMBINING DOUBLE ACUTE
+    '\u030c': (3, parse_art(['#.#', '.#.'], bottom_row=5)),        # COMBINING CARON
+    '\u0327': (2, parse_art(['##'], bottom_row=-1)),               # COMBINING CEDILLA
+    '\u0328': (2, parse_art(['#.', '.#'], bottom_row=-1)),         # COMBINING OGONEK
+    # Low quotes, single guillemets, math minus & brand emblem
+    '‚': (2, parse_art([
+        '.#',
+        '#.',
+    ], bottom_row=-1)),
+    '„': (5, parse_art([
+        '.#..#',
+        '#..#.',
+    ], bottom_row=-1)),
+    '‹': (2, parse_art([
+        '..',
+        '.#',
+        '#.',
+        '.#',
+        '..',
+    ])),
+    '›': (2, parse_art([
+        '..',
+        '#.',
+        '.#',
+        '#.',
+        '..',
+    ])),
+    '−': (4, parse_art([
+        '....',
+        '....',
+        '####',
+        '....',
+        '....',
+    ])),
+    '\uf8ff': (5, parse_art([
+        '..#..',
+        '.#.#.',
+        '#.#.#',
+        '.#.#.',
+        '..#..',
+    ])),
 }
 
 # ==============================================================================
@@ -1417,6 +1561,40 @@ RIFT_AUDIT_NOTES = {
     '↗': ('ext', '5×5 右上 45° 外链/跳转 UI 箭头。'),
     '↘': ('ext', '5×5 右下 45° 对角 UI 箭头。'),
     '↙': ('ext', '5×5 左下 45° 对角 UI 箭头。'),
+    '\u00a0': ('punct', '不间断空格（NBSP，320 u），与标准空格等宽。'),
+    '\u00ad': ('punct', '零宽软连字符（Soft Hyphen），完全对齐 Ndot-55 排版控制码。'),
+    'ı': ('ext', '1 列无点小写 ı（土耳其语及组合变音基干）。'),
+    'Ł': ('ext', '5 列波兰语 Ł，45° 对角斜线利落贯穿左侧主干。'),
+    'ł': ('ext', '3 列波兰语小写 ł，保留短右脚与清晰斜划。'),
+    '¨': ('ext', '独立间距分音符（Diaeresis）。'),
+    '´': ('ext', '独立间距锐音符（Acute）。'),
+    '¸': ('ext', '独立间距软音符（Cedilla）。'),
+    'ˆ': ('ext', '独立间距扬抑符（Circumflex）。'),
+    'ˇ': ('ext', '独立间距抑扬符（Caron）。'),
+    '˘': ('ext', '独立间距短音符（Breve）。'),
+    '˙': ('ext', '独立间距上圆点（Dot Above）。'),
+    '˚': ('ext', '独立间距上圆环（Ring Above）。'),
+    '˛': ('ext', '独立间距反尾形符（Ogonek）。'),
+    '˜': ('ext', '独立间距小波浪符（Small Tilde）。'),
+    '˝': ('ext', '独立间距双锐音符（Double Acute）。'),
+    '\u0300': ('ext', '零宽组合抑音符（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u0301': ('ext', '零宽组合锐音符（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u0302': ('ext', '零宽组合扬抑符（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u0303': ('ext', '零宽组合波浪符（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u0306': ('ext', '零宽组合短音符（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u0307': ('ext', '零宽组合上圆点（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u0308': ('ext', '零宽组合分音符（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u030a': ('ext', '零宽组合上圆环（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u030b': ('ext', '零宽组合双锐音符（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u030c': ('ext', '零宽组合抑扬符（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u0327': ('ext', '零宽组合软音符（支持 NFD 分解式 Unicode 字符组合）。'),
+    '\u0328': ('ext', '零宽组合反尾形符（支持 NFD 分解式 Unicode 字符组合）。'),
+    '‚': ('ext', '德/中欧低位单弯引号。'),
+    '„': ('ext', '德/中欧低位双弯引号，双笔间保留整列通透间隔。'),
+    '‹': ('ext', '2 列单左书名引号，居中于数学中轴。'),
+    '›': ('ext', '2 列单右书名引号，与 ‹ 严格镜像。'),
+    '−': ('ext', '4 列标准数学减号（Minus Sign），与等号 = 等宽对齐。'),
+    '\uf8ff': ('ext', 'TMRRW 55 品牌轨道菱徽（对齐 Ndot-55 的 U+F8FF 标志码位）。'),
 }
 
 # ==============================================================================
@@ -1439,6 +1617,8 @@ ACCENT_SPEC = [
     ('Ù', 'U', 'grave', '大写 U 加抑音符'), ('Ú', 'U', 'acute', '大写 U 加锐音符'),
     ('Û', 'U', 'circ',  '大写 U 加扬抑符'), ('Ü', 'U', 'uml',   '大写 U 加分音符'),
     ('Ý', 'Y', 'acute', '大写 Y 加锐音符'), ('Ÿ', 'Y', 'uml',   '大写 Y 加分音符'),
+    ('Ć', 'C', 'acute', '波兰/中欧大写 Ć'), ('Č', 'C', 'caron', '捷克/中欧大写 Č'),
+    ('Š', 'S', 'caron', '中欧大写 Š'),      ('Ž', 'Z', 'caron', '中欧大写 Ž'),
     # Lowercase
     ('à', 'a', 'grave', '小写 a 加抑音符'), ('á', 'a', 'acute', '小写 a 加锐音符'),
     ('â', 'a', 'circ',  '小写 a 加扬抑符'), ('ã', 'a', 'tilde', '小写 a 加波浪符'),
@@ -1455,6 +1635,8 @@ ACCENT_SPEC = [
     ('ù', 'u', 'grave', '小写 u 加抑音符'), ('ú', 'u', 'acute', '小写 u 加锐音符'),
     ('û', 'u', 'circ',  '小写 u 加扬抑符'), ('ü', 'u', 'uml',   '小写 u 加分音符'),
     ('ý', 'y', 'acute', '小写 y 加锐音符'), ('ÿ', 'y', 'uml',   '小写 y 加分音符'),
+    ('ć', 'c', 'acute', '波兰/中欧小写 ć'), ('č', 'c', 'caron', '捷克/中欧小写 č'),
+    ('š', 's', 'caron', '中欧小写 š'),      ('ž', 'z', 'caron', '中欧小写 ž'),
 ]
 
 def compose_extended(base_shapes):
@@ -1514,6 +1696,9 @@ def compose_extended(base_shapes):
             elif acc == 'circ':
                 c_mid = 2 if (cols >= 5 and base != 'a') else (1 if cols <= 4 else 1)
                 pts.extend([(c_mid - 1, r_low), (c_mid, r_low + 1), (c_mid + 1, r_low)])
+            elif acc == 'caron':
+                c_mid = 2 if (cols >= 5 and base != 'a') else 1
+                pts.extend([(c_mid - 1, r_low + 1), (c_mid, r_low), (c_mid + 1, r_low + 1)])
             elif acc == 'tilde':
                 if cols >= 5 and base != 'a':
                     pts.extend([(1, r_low), (2, r_low + 1), (3, r_low), (4, r_low + 1)])
@@ -1674,14 +1859,25 @@ def compile_ttf(family_name, subfamily_name, ps_name, description, shapes):
     # GID 1..N: Characters
     for ch in chars:
         cols, pts = shapes[ch]
-        if ch == ' ':
+        cp = ord(ch)
+        if ch in (' ', '\u00a0'):
             adv = 320
             lsb = 0
             glyph_blobs.append(b'')
             hmetrics.append((adv, lsb))
             continue
-        # Calculate optical advance width strictly from grid column span
-        if ch in '0123456789':
+        if ch == '\u00ad':
+            adv = 0
+            lsb = 0
+            glyph_blobs.append(b'')
+            hmetrics.append((adv, lsb))
+            continue
+        # Zero-width combining diacritical marks (U+0300..U+036F)
+        if 0x0300 <= cp <= 0x036F:
+            ink_w = max(0, cols - 1) * DX + DIAM
+            x_off = -int(round(320 + ink_w / 2.0))
+            adv = 0
+        elif ch in '0123456789':
             # Strict tabular width for 5-col digits
             ink_w = (5 - 1) * DX + DIAM
             adv = ink_w + 2 * SIDE_BEARING
@@ -1757,7 +1953,7 @@ def compile_ttf(family_name, subfamily_name, ps_name, description, shapes):
 
     end_codes = b''.join(struct.pack('>H', e) for _, e, _ in segments)
     start_codes = b''.join(struct.pack('>H', s) for s, _, _ in segments)
-    id_deltas = b''.join(struct.pack('>h', d) for _, _, d in segments)
+    id_deltas = b''.join(struct.pack('>h', ((d + 32768) & 0xFFFF) - 32768) for _, _, d in segments)
     id_range_offsets = b'\x00\x00' * seg_count
     subtable_len = 16 + seg_count * 8
     fmt4 = struct.pack('>HHHHHHH', 4, subtable_len, 0, seg_count_x2, search_range, entry_selector, range_shift)
@@ -1826,7 +2022,7 @@ def compile_ttf(family_name, subfamily_name, ps_name, description, shapes):
         50, 300,       # strikeout
         0,             # sFamilyClass
         b'\x02\x0b\x05\x03\x02\x02\x02\x02\x02\x04',  # panose
-        0x80000003, 0x00000062, 0, 0,  # unicode ranges (Basic Latin, Latin-1, Punctuation, Currency, Arrows, Math)
+        0x80000067, 0x00000062, 0, 0,  # unicode ranges (Basic Latin, Latin-1, Latin Ext-A, Modifiers, Combining, Punct, Currency, Arrows, Math)
         b'TMRW',       # achVendID
         0x0040,        # fsSelection (REGULAR)
         min(cps), max(cps),
@@ -1935,9 +2131,15 @@ def audit_font(name, shapes):
     min_global_clearance = 9999.0
     for ch in sorted(shapes.keys(), key=lambda c: ord(c)):
         cols, pts = shapes[ch]
-        if ch == ' ':
+        if ch in (' ', '\u00a0'):
             adv = 320
             x_off = 0
+        elif ch == '\u00ad':
+            adv = 0
+            x_off = 0
+        elif 0x0300 <= ord(ch) <= 0x036F:
+            adv = 0
+            x_off = -int(round(320 + (max(0, cols - 1) * DX + DIAM) / 2.0))
         elif ch in '0123456789':
             adv = (5 - 1) * DX + DIAM + 2 * SIDE_BEARING
             x_off = SIDE_BEARING

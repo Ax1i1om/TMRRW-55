@@ -1003,7 +1003,7 @@ footer {{
     <div class="hero-meta">
       <span>PROJECT: <b>TMRRW 55</b> (AXIIIOM DOT ITERATION III)</span>
       <span>GRID: <b>5×5 ANISOTROPIC MATRIX</b></span>
-      <span class="tag-red">AUDITED · 197 GLYPHS · 0 COLLISIONS</span>
+      <span class="tag-red">AUDITED · 239 GLYPHS · 100% NDOT-55 PARITY</span>
     </div>
 
     <div class="hero-stage show-datum" id="hero-stage">
@@ -1013,7 +1013,7 @@ footer {{
 
     <div class="hero-bottom">
       <p class="hero-lead">
-        以 <strong>Nothing Ndot-55</strong> 的 5 行极简大点阵与“横紧纵疏”非等距硬件节拍为骨，融合 <strong>Abster / Azonix / Anurati / Blanka</strong> 的建筑级断笔语言。全字库 <strong>197 个字符</strong>（含完整西欧 Latin-1 变音字母、连字、货币、数学与 UI 箭头）100% 锁死于同一正交矩阵，以 <strong>Row-3 建筑水平光缝</strong> 统领断笔，提供 <strong>Rift（平衡旗舰）</strong>、<strong>Phantom（先锋极简）</strong> 与 <strong>Core（无断笔基准）</strong> 三重真 TrueType 字库。
+        以 <strong>Nothing Ndot-55</strong> 的 5 行极简大点阵与“横紧纵疏”非等距硬件节拍为骨，融合 <strong>Abster / Azonix / Anurati / Blanka</strong> 的建筑级断笔语言。全字库 <strong>239 个字符</strong>（<strong>100% 对齐 Ndot-55 / Ndot-57 全部 220 码位</strong>，涵盖西欧/中东欧拉丁、组合变音符、货币、数学与 UI 箭头）100% 锁死于同一正交矩阵，提供 <strong>Rift（平衡旗舰）</strong>、<strong>Phantom（先锋极简）</strong> 与 <strong>Core（无断笔基准）</strong> 三重真 TrueType 字库。
       </p>
       <div class="hero-downloads">
         <a class="btn btn-red" download="TMRRW55-Rift.ttf" href="data:font/ttf;base64,{rift_b64}">↓ Rift.ttf (旗舰)</a>
@@ -1071,7 +1071,7 @@ footer {{
       <button type="button" class="btn" data-val="ANURATI BLANKA">ANURATI BLANKA</button>
       <button type="button" class="btn" data-val="NOTHING LONDON">NOTHING LONDON</button>
       <button type="button" class="btn" data-val="APEX AXIIIOM">APEX AXIIIOM</button>
-      <button type="button" class="btn" data-val="café naïve ü ß ← →">扩展欧文 · café naïve ü ß ← →</button>
+      <button type="button" class="btn" data-val="café naïve ü ß ĆČŁŠŽ ← →">全字符集 · café ü ß ĆČŁŠŽ ← →</button>
       <button type="button" class="btn" data-val="€24°C ± 98% © 2026 ↗">货币/温度/箭头</button>
       <button type="button" class="btn" data-val="Aa Bb Ee Ff Hh Kk">大小写与 H/a</button>
       <button type="button" class="btn" data-val="() <> [] $%&@?~">全符号严审</button>
@@ -1310,14 +1310,14 @@ footer {{
     <div class="sec-head">
       <div>
         <div class="sec-num">05 / FULL GLYPH AUDIT LEDGER</div>
-        <h2 class="sec-title">197 字符逐字审计总账</h2>
+        <h2 class="sec-title">239 字符逐字审计总账（100% 对齐 Ndot-55）</h2>
       </div>
       <p class="sec-sub">点击任意一行将自动跳转并在上方「单字点阵显微解剖台」中打开该字符的蓝图坐标。</p>
     </div>
 
     <div class="audit-tools">
       <div class="btn-group" id="ledger-filter">
-        <button type="button" class="btn active" data-lf="all">全部 (197)</button>
+        <button type="button" class="btn active" data-lf="all">全部 (239)</button>
         <button type="button" class="btn" data-lf="upper">大写 A–Z</button>
         <button type="button" class="btn" data-lf="lower">小写 a–z</button>
         <button type="button" class="btn" data-lf="digits">数字 0–9</button>
